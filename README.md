@@ -1,11 +1,11 @@
-# Portfolio — Ranjan Shrestha
+# Ranjan Shrestha: Portfolio
 
 This repository contains a personal portfolio website for Ranjan Shrestha. It is a simple static site built with HTML, CSS and JavaScript and is intended to be hosted on GitHub Pages.
 
 Contents
-- `index.html` — main page
-- `styles.css` — styling
-- `script.js` — dynamic rendering and interactions
+- `index.html`: main page
+- `styles.css`: styling
+- `script.js`: dynamic rendering and interactions
 
 Local development
 
